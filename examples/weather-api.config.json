@@ -1,0 +1,12 @@
+{
+    "name": "weather-api",
+    "base_url": "https://api.example-weather.com",
+    "auth_type": "api_key",
+    "api_key_header": "X-API-Key",
+    "token_env": "WEATHER_API_KEY",
+    "health_path": "/v1/health",
+    "timeout_seconds": 15,
+    "max_retries": 2,
+    "max_requests_per_run": 50,
+    "max_requests_per_day": 500
+}
