@@ -1,0 +1,6 @@
+id: "custom.api-connector-kit"
+title: "API Connector Kit (your own API)"
+description: "Plug-and-play connector foundation for your own API: config-driven auth (bearer, API key, basic), dry-run writes, token redaction, rate-limit hard stops and a setup wizard. Enter your own details and it works."
+include_in_prompt: true
+require_auth: true
+aliases: ["API connector", "REST API", "custom API"]

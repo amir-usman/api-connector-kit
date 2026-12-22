@@ -1,0 +1,11 @@
+{
+    "auth_type": "bearer",
+    "base_url": "https://api.example.com",
+    "health_path": "/v1/me",
+    "max_requests_per_day": 1000,
+    "max_requests_per_run": 100,
+    "max_retries": 2,
+    "name": "my-api",
+    "timeout_seconds": 30,
+    "token_env": "MY_API_TOKEN"
+}

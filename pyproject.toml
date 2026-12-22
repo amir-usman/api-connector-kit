@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-connector-kit"
+version = "0.1.0"
+description = "Plug-and-play, safety-first API connector foundation for Python and AI agents: config-driven auth, dry-run writes, token redaction, rate-limit and budget hard stops, built-in secret-leak scan, Muse connector generator. No OpenAPI spec required."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amir Usman" }]
+keywords = [
+    "api", "connector", "automation", "rest", "muse", "ai-agent",
+    "secret-scanning", "rate-limit", "dry-run",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/amir-usman/api-connector-kit"
+
+[project.scripts]
+api-connector = "api_connector_kit.cli:main"
+
+[tool.setuptools]
+packages = ["api_connector_kit"]

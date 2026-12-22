@@ -1,0 +1,25 @@
+# Your own config and secrets — never commit these
+config.json
+*.local.json
+.env
+.env.*
+*.token
+*.secret
+credentials*
+secrets*
+.api-connector-budget.json
+generated-connector/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
